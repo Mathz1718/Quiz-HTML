@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Quiz</title>
+  </head>
+  <body>
+    <header>
+      <h1>Quiz Sobre HTML, CSS e JavaScript</h1>
+      <p>Insira seu nome, desafiante!</p>
+      <input type="text" id="nome" placeholder="Seu nome aqui" />
+<button id="btnComecar">Começar Quiz</button>
+
+<script>
+  document.getElementById("btnComecar").addEventListener("click", function() {
+    const nome = document.getElementById("nome").value.trim();
+    
+    if (nome === "") {
+      alert("Por favor, insira seu nome antes de começar!");
+    } else {
+      localStorage.setItem("nomeJogador", nome);
+      window.location.href = "quiz.html";
+    }
+  });
+</script>
+    </header>
+  </body>
+</html>
