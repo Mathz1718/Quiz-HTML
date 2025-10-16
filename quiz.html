@@ -1,39 +1,38 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Quiz</title>
-</head>
-<body>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<script src="quiz.js"></script>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Quiz</title>
+  </head>
+  <body>
+    <main id="quiz-container">
+      <h2 id="pergunta">Pergunta</h2>
 
-  <main id="quiz-container">
-    <h2 id="pergunta">Pergunta</h2>
-
-    <div id="opcoes">
-      <button class="opcao">Alternativa 1</button>
-      <button class="opcao">Alternativa 2</button>
-      <button class="opcao">Alternativa 3</button>
-      <button class="opcao">Alternativa 4</button>
-    </div>
-
-    <button id="proxima">Próxima</button>
-
-
-    <section id="resultado" class="hidden">
-      <h2 id="tituloResultado">Resultado Final</h2>
-      <p id="mensagem"></p>
-      <div class="grafico">
-        <div id="barra"></div>
+      <div id="opcoes">
+        <button class="opcao">Alternativa 1</button>
+        <button class="opcao">Alternativa 2</button>
+        <button class="opcao">Alternativa 3</button>
+        <button class="opcao">Alternativa 4</button>
       </div>
-      <p id="porcentagem"></p>
-      <button onclick="window.location.href='index.html'">Voltar ao início</button>
-    </section>
-  </main>
 
-  <script src="quiz.js"></script>
-</body>
+      <button id="proxima">Próxima</button>
+
+      <section id="resultado" class="hidden">
+        <h2 id="tituloResultado">Resultado Final</h2>
+        <p id="mensagem"></p>
+        <div class="grafico">
+          <div id="barra"></div>
+        </div>
+        <p id="porcentagem"></p>
+        <button onclick="window.location.href='index.html'">
+          Voltar ao início
+        </button>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="scripts/quiz.js"></script>
+  </body>
 </html>
